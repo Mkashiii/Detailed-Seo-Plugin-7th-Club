@@ -1,0 +1,1 @@
+# Detailed-Seo-Plugin-7th-Club
