@@ -1,5 +1,5 @@
 # 7th Club SEO Analyzer Pro v2.0
-
+This is the main file 
 **Professional Chrome Extension — White Label SEO Analysis Tool**
 *Built & branded by [7thclub.com](https://7thclub.com)*
 
